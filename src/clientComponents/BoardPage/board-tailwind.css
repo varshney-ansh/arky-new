@@ -1,0 +1,11 @@
+/* Tailwind CSS v4 for board components only */
+@import "tailwindcss";
+
+/* Additional board-specific styles */
+#board-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Add any custom board styles here */

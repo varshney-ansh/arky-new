@@ -1,0 +1,208 @@
+@import "@wonderflow/react-components/core/utils/media.css";
+
+/* Define the main container for container queries */
+.chatContainer {
+    container-type: inline-size;
+    container-name: chat-layout;
+    width: 100%;
+}
+
+.sidebar {
+    background-color: var(--dimmed-0);
+    max-width: 228px;
+    height: 100vh;
+    border-right: 1px solid var(--dimmed-1);
+}
+
+.brandLogo svg {
+    fill: var(--dimmed-9);
+}
+
+
+.brandLogo {
+    flex-grow: 0 !important;
+}
+
+.ListItem {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+}
+
+.MenuWithNoIcon span {
+    padding: 4px 8px 4px 1rem !important;
+}
+
+.MenuWithNoIcon span div div p {
+    color: var(--dimmed-6) !important;
+}
+
+.MenuWithNoIcon.active span div div p {
+    color: var(--dimmed-7) !important;
+}
+
+.MenuWithNoIcon:hover span div div p {
+    color: var(--dimmed-7) !important;
+}
+
+.sidebar {
+    position: relative;
+}
+
+.popoverDiv {
+    padding-left: 0px !important;
+}
+
+.sidebarBottom {
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
+
+.profilePopOver {
+    position: absolute;
+    bottom: 60px;
+}
+
+.chatboxInput {
+    max-width: 768px;
+    width: 100%;
+    margin: 0 auto 16px auto;
+    position: relative;
+}
+
+.chatboxInputWrapper {
+    width: 100%;
+    padding: 0 16px 16px 16px;
+    margin-top: auto;
+    /* background-color: var(--background, white); */
+    /* z-index: 10; */
+    flex-grow: 0 !important;
+}
+
+.Navbar {
+    background-color: var(--dimmed-0);
+    height: 65.7px;
+    flex-grow: 0 !important;
+    border-bottom: 1px solid var(--dimmed-1);
+}
+
+.sendButton {
+    flex-grow: 0 !important;
+    border-radius: 0 .25rem .25rem 0 !important;
+    height: 40px !important;
+    width: 40px !important;
+}
+
+.chatboxMessages {
+    padding: 32px 16px 16px 16px;
+    max-width: calc(728px + 40px);
+    width: 100%;
+    margin: 0 auto;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.botMessageOption{
+    background-color: transparent !important;
+    flex-grow: 0 !important;
+}
+
+
+.botAvatar {
+    background-color: transparent !important;
+    position: absolute;
+    left: -24px;
+    width: 40px !important;
+    height: 40px !important;
+    /* border: 1px solid var(--dimmed-6); */
+}
+
+.botMessage {
+    position: relative;
+}
+
+.botMessageContainer {
+    padding: 8px 8px 8px 16px;
+}
+
+.userMessage {
+    background-color: var(--dimmed-0);
+    max-width: max-content;
+    padding: 12px 16px;
+    border-radius: 12px 0px 12px 12px;
+}
+
+.chatbox {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow: hidden;
+}
+
+.WhenNoChatsBox {
+    flex-grow: 0;
+    height: max-content;
+    position: absolute;
+    top: 30vh;
+    width: 100%;
+}
+
+.WhenNoChatsBox p {
+    text-align: center !important;
+    font-size: 36px !important;
+}
+
+.WhenNoChatsBox p:first-child {
+    font-size: 48px !important;
+    padding-bottom: 20px;
+}
+
+.mobileMenuIcon {
+    background-color: var(--dimmed-0);
+    flex-grow: 0 !important;
+    padding-left: 0 !important;
+    display: none;
+}
+
+.mobileMenuIcon svg {
+    fill: var(--dimmed-9);
+}
+
+.mobileSidebar {
+    display: flex !important;
+    position: absolute;
+    top: 0;
+    left: 0 !important;
+    z-index: 1;
+    width: 100% !important;
+}
+
+
+@container chat-layout (width < 768px) {
+    .sidebar {
+        position: absolute;
+        left: -288px;
+    }
+
+    .chatboxInputWrapper {
+        padding: 12px !important;
+    }
+
+    .chatboxMessages {
+        max-width: calc(100% - 40px);
+    }
+
+    .botAvatar {
+        left: -24px !important;
+    }
+
+    .WhenNoChatsBox p:last-child {
+        line-height: 2.5rem !important;
+    }
+
+    .mobileMenuIcon {
+        display: flex;
+    }
+}

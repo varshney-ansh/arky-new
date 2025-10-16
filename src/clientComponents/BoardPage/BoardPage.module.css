@@ -1,0 +1,6 @@
+.sidepanel{
+    position: absolute;
+    z-index: 10;
+    left: 10px;
+    top: 10vh;
+}

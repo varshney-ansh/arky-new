@@ -1,0 +1,36 @@
+{
+  "name": "nextjs-wanda-playground",
+  "version": "0.1.0",
+  "private": false,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@neodrag/react": "^2.3.1",
+    "@tailwindcss/postcss": "^4.1.14",
+    "@types/node": "20.2.1",
+    "@types/react": "18.2.6",
+    "@types/react-dom": "18.2.4",
+    "@wonderflow/react-components": "12.1.1",
+    "@wonderflow/symbols": "12.1.1",
+    "@wonderflow/themes": "12.1.1",
+    "@wonderflow/tokens": "12.1.1",
+    "@xyflow/react": "^12.8.6",
+    "dagre": "^0.8.5",
+    "eslint": "8.40.0",
+    "eslint-config-next": "13.4.3",
+    "next": "^15.5.4",
+    "postcss": "^8.5.6",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "tailwindcss": "^4.1.14",
+    "typescript": "5.0.4"
+  },
+  "devDependencies": {
+    "@svgr/webpack": "^8.0.1",
+    "@wonderflow/config": "12.1.1"
+  }
+}
